@@ -5,19 +5,10 @@
 ## Проекты
 
 ### [gmsv_libgit2_gmod](https://github.com/cxxflower/gmsv_libgit2_gmod)
-Бинарный модуль Garry's Mod (`gmsv`) для работы с Git из Lua через libgit2.
-
-- Rust + gmod-rs + git2-rs (vendored libgit2/OpenSSL)
-- Асинхронные задачи (`Task`) для тяжёлых операций (clone/fetch/push/pull и т.д.)
-- Практичный Lua API для репозиториев, коммитов, веток, diff, merge и remote-операций
+Модуль для Garry's Mod, который даёт управлять Git прямо из Lua-кода сервера: клонировать репозитории, делать коммиты, пушить, смотреть diff и т.д.
 
 ### [gmsv_postgres_gmod](https://github.com/cxxflower/gmsv_postgres_gmod)
-Бинарный модуль Garry's Mod (`gmsv`) для PostgreSQL на Rust.
-
-- Асинхронный API (Task/callback), без блокировки серверного потока
-- Подключение с TLS/mTLS, пул соединений, query/exec/prepare/transactions
-- LISTEN/NOTIFY, COPY, курсоры, typed params, JSON/quote helpers
-- Подробная документация с примерами
+Модуль для Garry's Mod для работы с PostgreSQL из Lua. Подключение к базе, запросы, транзакции, LISTEN/NOTIFY — без блокировки сервера.
 
 ## Стек
 
