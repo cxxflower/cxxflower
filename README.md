@@ -21,4 +21,4 @@
 
 ## Стек
 
-`Rust` · `Lua` · `Garry's Mod` · `PostgreSQL` · `Git/libgit2` · `Linux`
+`Node.js` · `JavaScript` · `Lua` · `HTML` · `CSS` · `SQL (PostgreSQL)` · `PHP` · `Python` · `Rust` · `Linux`
