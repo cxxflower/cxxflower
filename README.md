@@ -1,16 +1,16 @@
-# Привет, я cxxflower
+# Hi, I'm cxxflower
 
-Делаю модули для Garry's Mod, сайты, API-сервисы и т.д.
+I build Garry's Mod modules, websites, API services, and more.
 
-## Проекты
+## Projects
 
 ### [gmsv_libgit2_gmod](https://github.com/cxxflower/gmsv_libgit2_gmod)
-Модуль для Garry's Mod, который даёт управлять Git прямо из Lua-кода сервера: клонировать репозитории, делать коммиты, пушить, смотреть diff и т.д.
+A Garry's Mod module that lets you work with Git directly from server-side Lua: clone repositories, create commits, push, inspect diffs, and more.
 
 ### [gmsv_postgres_gmod](https://github.com/cxxflower/gmsv_postgres_gmod)
-Модуль для Garry's Mod для работы с PostgreSQL из Lua. Подключение к базе, запросы, транзакции, LISTEN/NOTIFY — без блокировки сервера.
+A Garry's Mod module for working with PostgreSQL from Lua. Database connections, queries, transactions, LISTEN/NOTIFY — without blocking the server.
 
-## Стек
+## Stack
 
 <p>
   <a href="https://skillicons.dev">
