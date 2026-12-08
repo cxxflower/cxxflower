@@ -21,4 +21,8 @@
 
 ## Стек
 
-`Node.js` · `JavaScript` · `Lua` · `HTML` · `CSS` · `SQL (PostgreSQL)` · `PHP` · `Python` · `Rust` · `Linux`
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,js,lua,html,css,postgres,php,python,rust,linux&perline=10" alt="Node.js, JavaScript, Lua, HTML, CSS, PostgreSQL, PHP, Python, Rust, Linux" />
+  </a>
+</p>
