@@ -1,5 +1,7 @@
 # Привет, я cxxflower
 
+Делаю модули для Garry's Mod, сайты, API-сервисы и т.д.
+
 ## Проекты
 
 ### [gmsv_libgit2_gmod](https://github.com/cxxflower/gmsv_libgit2_gmod)
